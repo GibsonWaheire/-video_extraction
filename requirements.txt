@@ -1,0 +1,6 @@
+TTS==0.22.0
+openai-whisper==20231117
+Pillow==10.4.0
+pydub==0.25.1
+tqdm==4.66.4
+numpy==1.26.4
